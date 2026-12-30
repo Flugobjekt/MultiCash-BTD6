@@ -180,7 +180,8 @@ public class MultiCash : BloonsTD6Mod
                     GlobalMultiplier.SetValue(Math.Clamp(multiplier, 0.01, 100.0));
                 }
             }),
-            ((double)GlobalMultiplier).ToString()
+            ((double)GlobalMultiplier).ToString(),
+            null
         );
 
         PopupScreen.instance.ModifyField(field =>
